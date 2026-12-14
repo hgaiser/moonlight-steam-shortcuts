@@ -1,5 +1,7 @@
 # moonlight-steam-shortcuts
 
+⚠️ Deprecated in favor of https://github.com/hgaiser/moonrise
+
 Automatically create Steam shortcuts for all your [Moonlight](https://moonlight-stream.org/) game streaming apps, complete with boxart and a Moonlight logo overlay.
 
 Every game launch triggers a background sync, so your shortcuts stay up-to-date as you add or remove apps on your host.
